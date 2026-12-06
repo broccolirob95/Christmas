@@ -1,3 +1,1 @@
-// Incolla qui i dati del tuo progetto Firebase (vedi LEGGIMI-FIREBASE.txt).
-// Finché è vuoto l'app funziona, ma salva solo sul telefono.
-window.FBCFG={apiKey:"",authDomain:"",databaseURL:"",projectId:"",appId:""};
+window.FBCFG={apiKey:"AIzaSyCLyRw6veWjMOt1EPhw9sqbUSkJTAza0FA",authDomain:"christmas-231ff.firebaseapp.com",databaseURL:"https://christmas-231ff-default-rtdb.europe-west1.firebasedatabase.app",projectId:"christmas-231ff",appId:"1:944258102480:web:e79e336527381ff0659ad5"};
