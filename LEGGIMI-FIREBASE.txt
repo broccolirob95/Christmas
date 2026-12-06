@@ -1,0 +1,15 @@
+COLLEGARE CHRISTMAS ALL'ONLINE (una volta sola, ~10 minuti, gratis, senza carta)
+
+1. Vai su console.firebase.google.com e accedi con Google.
+2. "Crea un progetto" (o "Aggiungi progetto"), nome: christmas. Disattiva Google Analytics. Crea.
+3. Menu a sinistra: Build, poi Realtime Database, poi "Crea database". Posizione: Belgio (europe-west1). Scegli "modalità test".
+4. Scheda "Regole": cancella tutto, incolla questo e premi Pubblica:
+   {"rules":{".read":true,".write":true}}
+5. Ingranaggio in alto a sinistra, "Impostazioni progetto". In "Le tue app" tocca l'icona web </>, dai un nome, "Registra app".
+6. Compare un blocco "firebaseConfig". Copia apiKey, authDomain, databaseURL, projectId, appId.
+   Se databaseURL non c'è, copialo dalla pagina Realtime Database (inizia con https:// e finisce con firebasedatabase.app).
+7. Apri il file config.js, incolla i valori tra le virgolette, salva e carica config.js su GitHub al posto del vecchio.
+
+Fatto: da quel momento ogni modifica fatta nell'app compare a tutti.
+ATTENZIONE: chiunque abbia il link può modificare i dati. Condividilo solo con chi vuoi.
+Foto e modelli 3D: online fino a 8 MB ciascuno. La statuetta si può anche caricare come file statuetta.glb nella cartella su GitHub.
